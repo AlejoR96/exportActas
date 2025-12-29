@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f3f8;
+}
+
+header {
+  background: #1f3c88;
+  padding: 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.toolbar {
+  margin-top: 10px;
+}
+
+.btn-file {
+  background: #fff;
+  color: #1f3c88;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  border: 2px solid #fff;
+}
+
+.btn-file input {
+  display: none;
+}
+
+.grid {
+  display: grid;
+  gap: 40px;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  border-left: 5px solid #1f3c88;
+}
+
+.kv {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  row-gap: 6px;
+}
+
+.k {
+  font-weight: bold;
+  color: #333;
+}
+
+.v {
+  color: #444;
+}
+
+.comments {
+  color: #555;
+  font-style: italic;
+}
+
+
+.btn-export {
+  margin-left: 12px;
+  background: #ff7a18;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  /* padding: 10px 14px; */
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-export:hover {
+  filter: brightness(0.95);
+}
